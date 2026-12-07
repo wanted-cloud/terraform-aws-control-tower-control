@@ -21,7 +21,7 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
 
-- <a name="requirement_aws"></a> [aws](#requirement\_aws) (~> 5.0)
+- <a name="requirement_aws"></a> [aws](#requirement\_aws) (5.100.0)
 
 ## Providers
 
@@ -151,7 +151,7 @@ Description: OU ARN on which the control is enabled — pass-through of var.targ
 
 The following resources are used by this module:
 
-- [aws_controltower_control.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/controltower_control) (resource)
+- [aws_controltower_control.this](https://registry.terraform.io/providers/hashicorp/aws/5.100.0/docs/resources/controltower_control) (resource)
 
 ## Usage
 
@@ -184,7 +184,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 5.0"
+      version = "5.100.0"
     }
   }
 }
